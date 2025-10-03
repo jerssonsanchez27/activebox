@@ -1,0 +1,423 @@
+body{
+      font-family: 'Raleway', sans-serif;
+      margin: 0;
+}
+
+.seccion1{
+    color: white;
+    background: 
+    linear-gradient(rgba(43, 47, 74, 0.86)),
+    url(/assets/Layer_34.png) no-repeat center center/cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cabeza{
+    display: flex;
+    align-items: center;
+    padding: 2rem;
+    gap: 15rem;
+    
+}
+
+.linea{
+  border: none;
+  height: 1px;
+  background: rgba(255,255,255,0.47);
+  width: 66%;
+  margin: 0 auto;
+}
+
+.div1 img{
+    width: 80%;
+}
+
+.div2 ul {
+    display: flex;
+    list-style: none;
+    text-decoration: none;
+
+}
+
+.div2 nav ul{
+    gap: 30px;
+}
+
+.div2 ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+}
+
+.div3{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.div3 h1{
+    font-size: 3rem;
+    margin-top: 6rem;
+    margin-bottom: 0;
+}
+
+.div3 p{
+    text-align: center;
+    margin-bottom: 5rem;
+    font-size: 17px;
+}
+
+.div3 button{
+    margin-bottom: 5rem;
+    border: none;
+    background-color: #e84546;
+    width: 10rem;
+    height: 2.5rem;
+    color: white;
+    font-size: 11px;
+    border-radius: 2px;
+}
+
+
+.div4, .div5{
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    padding: 4rem;
+    gap:60px;
+}
+
+.contenedor1, .contenedor2, .contenedor3, .contenedor4, .contenedor5, .contenedor6{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.contenedor1 img{
+    width: 16%;
+}
+
+.contenedor2 img{
+ width: 16%;
+  
+}
+
+.contenedor3 img{
+ width: 12%;
+    height: 22%;
+}
+
+.contenedor4 img{
+ width: 16%;
+   
+}
+
+.contenedor5 img{
+ width: 16%;
+   
+}
+
+.contenedor6 img{
+ width: 16%;
+  
+}
+
+.contenedor h2{
+    font-size: 10px;
+}
+
+.contenedor1 h2, .contenedor2 h2, .contenedor3 h2, .contenedor4 h2, .contenedor5 h2, .contenedor6 h2{
+font-size: 12px;
+margin-top: 20px;
+
+}
+
+.contenedor1 p, .contenedor2 p, .contenedor3 p, .contenedor4 p, .contenedor5 p, .contenedor6 p{
+    font-size: 12px;
+    text-align: center;
+    color: #696b6e;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-auto-rows: 280px;
+  gap: 3px;
+  width: 100%;
+}
+
+.item {
+  position: relative;
+  overflow: hidden;
+}
+
+.item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+  display: block;
+}
+
+.item:hover img {
+  transform: scale(1.1);
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 0, 0, 0.85);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.item:hover .overlay {
+  opacity: 1;
+}
+
+.overlay h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.overlay p {
+  font-size: 14px;
+}
+
+.equipo {
+  width: 90%;
+  margin: auto;
+  padding: 50px 0;
+}
+
+.equipo-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-areas: 
+    "ruth timothy victoria beverly";
+  gap: 30px;
+}
+
+.miembro {
+  background: #fff;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.miembro img {
+  max-width: 100%;
+}
+
+.miembro h2 {
+  font-size: 20px;
+  margin: 10px 0 5px;
+  text-align: start;
+}
+
+.miembro h3 {
+  text-align: start;
+  font-size: 14px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+  font-weight: 100;
+}
+
+.miembro p {
+  text-align: start;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.redes{
+    display: flex;
+}
+
+.redes img {
+   width: 20px;
+  height: 20px;
+  object-fit: contain;
+  cursor: pointer;
+  padding: 8px;
+  border: 1px solid #ccc;
+  margin: 5px;
+  border-radius: 1px;
+  transition: all 0.3s ease;
+}
+
+.miembro-ruth { grid-area: ruth; }
+.miembro-timothy { grid-area: timothy; }
+.miembro-victoria { grid-area: victoria; }
+.miembro-beverly { grid-area: beverly; }
+
+
+.testimonio {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+  min-height: 400px;
+}
+
+.columna-izquierda img {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.columna-derecha {
+  background-color: #5c3b4d; 
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: baseline;
+}
+
+blockquote {
+   font-family: 'Cardo', serif;
+  font-style: italic;
+  font-size: 24px;
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+.autor {
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.paginacion {
+  display: flex;
+  gap: 8px;
+}
+
+.paginacion span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.4);
+  display: inline-block;
+}
+
+.paginacion .activo {
+  background: #fff;
+}
+
+
+.seccion-descarga {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: #fff;
+}
+
+.contenedor-descarga h2 {
+    font-size: 28px;
+    font-weight: 400;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.contenedor-descarga p {
+    font-size: 14px;
+    font-weight: bold;
+    color: #666;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+.boton-descarga {
+    background-color: #e74c3c;
+    color: #fff;
+    border: none;
+    padding: 15px 40px;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+.boton-descarga:hover {
+    background-color: #c0392b;
+}
+
+.seccion-informacion {
+  background-color: #3b3b69; 
+  padding: 60px 20px;
+  color: #ccc;
+}
+
+.contenedor-informacion {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+  gap: 40px;
+}
+
+.columna h2 {
+  font-size: 14px;
+  font-weight: bold;
+  color: #fff;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.columna p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #bbb;
+}
+
+.iconos-redes {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.iconos-redes img {
+  width: 20px;
+  height: 20px;
+   object-fit: contain;
+  padding: 8px;
+  border: 1px solid #bbb;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.iconos-redes img:hover {
+  background: #fff;
+  border-color: #fff;
+}
+
+.pie-final {
+    background-color: #313455;
+    text-align: center;
+    padding: 20px;
+    color: #bbb;
+    font-size: 14px;
+}
+
+.pie-final p {
+    margin: 5px 0;
+}
+
+.pie-final .corazon {
+    color: red;
+}
